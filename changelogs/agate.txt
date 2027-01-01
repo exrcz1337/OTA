@@ -1,11 +1,30 @@
-Synkaeon 1.0, first official release
+Synkaeon 1.0, 1 January update
 
 Highlights:
 ==============================
-- Android 17 QPR2, based on LineageOS
-- Aeon Lab in Settings for all customization
-- New Synkaeon look, logo and boot animation
-- Bubble notifications: open apps in a bubble from their notification
+- New app switcher: hold a back swipe to jump between your last apps,
+  turn it on in Aeon Lab > Miscellaneous
+- Pick from four switcher looks, and set the hold time and number of apps
+- Triple tap the navigation handle to open the current app in a freeform
+  window, turn it on in Aeon Lab > Status bar
+- Liquid Glass reworked: follows the light and dark theme, with clearer
+  text in the shade, dialogs and power menu
+- ColorOS style: glass tiles and notification cards that light up where you touch
+- ColorOS shade has its own switch on the Quick Settings panel style page
+- Quick Settings: side by side landscape layout for every panel style
+- Icon packs now apply to Quick Settings tiles
+- The volume slider can show in the separate Quick Settings panel
+- Back gesture arrow styles from the Theme Store now apply
+- Lock screen music player moved below the clock
+- Screenshots: delete button right after you take one
+- Lower quality screen recordings are now 720p at 30 fps, for smaller files
+- Animated Synkaeon banner on the plain Android version and About pages
+- The donors list is back on the Aeon Lab About page
+
+Device changelog:
+- Fixed phantom charging on unplug
+- Fixed screen brightness when exitind doze
+- Mi camera included
 
 Notes:
 ==============================
@@ -13,4 +32,4 @@ Notes:
 - Firmware: https://xmfirmwareupdater.com/firmware/agate/
 - Google Apps are included, do not flash GApps.
 - Report bugs with a log in https://t.me/SynkaeonChat
-
+- Recovery file - https://gofile.io/d/nE9mWtqv
